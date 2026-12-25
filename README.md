@@ -1,49 +1,70 @@
-# bootcamp_projects
 
-Data science bootcamp with unchista
+# 📊 Data Science Bootcamp Projects
 
-We learn 10 sprint during 4 month program.
+A collection of selected projects completed during the Data Science Bootcamp (Batch 06) at DataRockie.
 
-- **`Spreadsheets`**
-     - Dynamic Query :
-       https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit?pli=1#gid=1981431105
+## 💻 Selected Projects
 
-     - Convert TH to EN Date :
-       https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit?pli=1#gid=1656509133
+### 📑 1. Spreadsheets
 
-     - ID Card Parser :
-       https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit?pli=1#gid=1656509133  
+- [Dynamic Query](https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit#gid=1981431105)
+- [Convert Thai to English Date](https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit#gid=1656509133)
+- [ID Card Parser](https://docs.google.com/spreadsheets/d/1MuJEa6mITBt4wdcXOCIwGh3vDcv1q-zmig5KDH_VG6g/edit#gid=2014543270)
 
-- **`SQL Database`** 
-     - Restuarant Owener 🍕🥩 : Create and analyze restuarant data 🍕🍝 by using SQL     
-       https://replit.com/@UnchistaVisuth1/SQLhomeworkbatch6#restaurant.sql
-       
-- **`R Programming`**
+### 🗃️ 2. SQL Database
 
+**🍕 Restaurant Sales Analysis**
 
-- **`Data Transformation`**
+- Designed a relational database with one fact table and four dimension tables.
+- Analyzed restaurant sales, customer spending, popular menu items, and payment methods using SQLite.
+- [View SQL Source Code](./SQL/restaurant.sql)
 
+### 🐍 3. Python Programming
 
-- **`Data Visualization`**
+**✊✌️✋ Rock, Paper, Scissors Game**
 
+- Developed a simple interactive game using Python.
+- [View Google Colab Notebook](https://colab.research.google.com/drive/1aPW36TJXbJMGX3OlkUoeOpN21mXYzyXl?usp=sharing)
 
-- **`Statistic`**
+**🏧 ATM Simulation**
 
+- Developed an ATM simulation using object-oriented programming (OOP).
+- [View Google Colab Notebook](https://colab.research.google.com/drive/1UVffGoU0_6DeDHCyH38JVuFoJ6cnxyPz?usp=sharing)
 
-- **`Intro to 'Classical' Machine Learning`**
+### 📈 4. Python for Data Analysis
 
+**🛒 Sales Data Analysis — Final Project**
 
-- **`Intro to Python`**
-     - Pao ying Chub 👊🏻✌🏻🖐🏻 : Choose a weapon of rock 👊🏻, scissors ✌🏻 or paper 🖐🏻 to fight a bot.
-       https://colab.research.google.com/drive/1aPW36TJXbJMGX3OlkUoeOpN21mXYzyXl?usp=sharing
+- Explored and analyzed sales data using Python and Pandas.
+- [View Jupyter Notebook](./Python/sales_data_analysis.ipynb)
 
-     - ATM 🏧💰 : Create ATM class with `OOP` and ATM Operation.
-       https://colab.research.google.com/drive/1UVffGoU0_6DeDHCyH38JVuFoJ6cnxyPz?usp=sharing
+### 🤖 5. R Programming and Machine Learning
 
-- **`Essential Python for Data Analyst`**
-     - Analyzing Sales Data 🧑🏻‍💼📊 : explore and analyze sales data by using `Pandas Foundation`
-       https://datalore.jetbrains.com/notebook/JGlqCFehH7OA78nk9XLljK/VjXzYFRJtQ2JTtBkMVSaNa
+**📉 Regression Model**
 
-- **`Dashboard`**
+- [View R Source Code](./project-ml/regression_model.r)
 
-Badges : https://badgr.com/public/assertions/j6PB1-bkSkyRtlBIb0U06Q?identity__email=unchistavisut@gmail.com
+**🌐 Introduction to Web Scraping**
+
+- [View Project PDF](./Batch%2006%20-%20Intro%20to%20Web%20Scarping%20%28Datalore%20notebook%29.pdf)
+
+## 📚 Course Topics
+
+- Spreadsheets
+- SQL Databases
+- R Programming
+- Data Transformation
+- Data Visualization
+- Statistics
+- Introduction to Machine Learning
+- Python Programming
+- Python for Data Analysis
+- Dashboards
+
+## 🎓 Certification
+
+**Certified Professional Data Analyst**
+
+- Issued by DataRockie School
+- Issued on 28 February 2023
+- [Verify Digital Badge](https://badges.parchment.com/public/assertions/j6PB1-bkSkyRtlBIb0U06Q?identity__email=unchistavisut@gmail.com)
