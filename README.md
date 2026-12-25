@@ -18,6 +18,7 @@ A collection of selected projects completed during the Data Science Bootcamp (Ba
 - Designed a relational database with one fact table and four dimension tables.
 - Analyzed restaurant sales, customer spending, popular menu items, and payment methods using SQLite.
 - [View SQL Source Code](./SQL/restaurant.sql)
+- [Run SQL Live Demo](https://dbfiddle.uk/uJc3RWSy)
 
 ### 🐍 3. Python Programming
 
